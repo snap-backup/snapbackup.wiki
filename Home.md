@@ -1,1 +1,6 @@
-Welcome to the snapbackup wiki!
+Snap Backup Wiki
+================
+
+Pages:
+   * [[Translator Steps|Translator-Steps]]
+   * [[Contributor Steps|Contributor-Steps]]
